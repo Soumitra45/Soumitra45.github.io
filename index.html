@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soumitra Ashwin Aghor — Resume</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+  :root {
+    --ink: #000;
+    --gray: #6b6b6b;
+    --rule: #000;
+    --link: #00008b;       /* darkblue, matches your LaTeX */
+    --maxw: 800px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: Charter, 'Bitstream Charter', Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: #f3f3f1;
+    margin: 0;
+    padding: 30px 16px;
+    line-height: 1.4;
+    font-size: 15px;
+  }
+
+  .page {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    background: #fff;
+    padding: 48px 56px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  }
+
+  /* ---- Header ---- */
+  header { text-align: center; }
+  header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.05;
+    margin: 0;
+    letter-spacing: 0.5px;
+  }
+  .location {
+    font-style: italic;
+    color: var(--gray);
+    font-size: 15px;
+    margin: 4px 0 8px;
+  }
+  hr.bar {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 0;
+  }
+  .contact {
+    font-size: 13px;
+    padding: 5px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 0;
+  }
+  .contact a { color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+  .contact a:hover { text-decoration: underline; }
+  .contact .sep { margin: 0 10px; color: #999; }
+  .contact svg { width: 13px; height: 13px; fill: currentColor; flex-shrink: 0; }
+
+  /* ---- Sections ---- */
+  section { margin-top: 16px; }
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 5px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  p { margin: 4px 0; }
+
+  /* ---- Heading rows: title left, date right ---- */
+  .entry { margin-top: 8px; }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 14px;
+  }
+  .row .left { padding-left: 10px; }
+  .row .right { white-space: nowrap; text-align: right; }
+  .bold { font-weight: 700; }
+  .ital { font-style: italic; }
+
+  ul {
+    margin: 4px 0 0;
+    padding-left: 32px;
+    list-style: none;
+  }
+  li { margin: 2px 0; position: relative; }
+  li::before {
+    content: "–";
+    position: absolute;
+    left: -16px;
+  }
+
+  .skills-list { padding-left: 30px; list-style: none; }
+  .skills-list li::before { content: "–"; left: -16px; }
+
+  a.link { color: var(--link); text-decoration: none; }
+  a.link:hover { text-decoration: underline; }
+
+  /* ---- Toolbar (hidden on print) ---- */
+  .toolbar {
+    max-width: var(--maxw);
+    margin: 0 auto 14px;
+    text-align: right;
+  }
+  .btn {
+    font-family: inherit;
+    font-size: 14px;
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .btn:hover { background: #222; }
+
+  /* ---- Print ---- */
+  @media print {
+    body { background: #fff; padding: 0; font-size: 10.5pt; }
+    .page { box-shadow: none; max-width: none; padding: 0; }
+    .toolbar { display: none; }
+    a.link { color: var(--link); }
+    @page { margin: 1.3cm; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="btn" onclick="window.print()">Download / Print PDF</button>
+  </div>
+
+  <div class="page">
+
+    <header>
+      <h1>SOUMITRA ASHWIN AGHOR</h1>
+      <div class="location">Nagpur, Maharashtra, India</div>
+      <hr class="bar">
+      <div class="contact">
+        <a href="tel:+919869083136">
+          <svg viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58z"/></svg>
+          +91 9869083136</a>
+        <span class="sep">|</span>
+        <a href="mailto:aghorsoumitra4517@gmail.com">
+          <svg viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+          aghorsoumitra4517@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/soumitra-aghor-17b2841a2/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+          LinkedIn Profile</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/TitaniumLegend" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+          Github profile</a>
+      </div>
+      <hr class="bar">
+    </header>
+
+    <section>
+      <h2>Personal Profile</h2>
+      <p>Final-Year Computer Science and Electronics student with hands-on experience in app development, cloud computing, and embedded systems. Skilled in Python, Java, and Flutter with internship experience in mobile app development. Looking for opportunities to apply technical expertise to real-world problems.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Shri Ramdeobaba College of Engineering and Management</span>
+          <span class="right bold">2022 – Present</span>
+        </div>
+        <div class="row">
+          <span class="left ital">B.Tech in Computer Science and Electronics</span>
+          <span class="right ital">CGPA: 8.25/10.0</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Publications and Patents</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Edge Computing-based Real-Time Surveillance System with YOLOv8 Object Detection using NVIDIA Jetson Nano</span>
+          <span class="right">Published in <a class="link" href="https://ieeexplore.ieee.org/document/11034845" target="_blank" rel="noopener">IEEE Xplore</a></span>
+        </div>
+        <ul>
+          <li>Presented a research paper on edge computing-based surveillance system using tools such as YOLOv8, NVIDIA Jetson Nano, OpenCV, TensorRT at ICPCSN 2025</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Design Patent – “A Wearable Device for Stress Monitoring”</span>
+          <span class="right bold">Published, India (2025)</span>
+        </div>
+        <ul>
+          <li>Published a design patent on the topic “A wearable device for stress monitoring” in collaboration with 3 other students.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Intern (Software Development) | Aeries Technology (ATG Business Group)</span>
+          <span class="right ital">January 2026 – Current</span>
+        </div>
+        <ul>
+          <li>Aeries Technology is a global consulting and IT services firm specializing in building and managing Global Capability Centers (GCCs) for private equity-backed companies.</li>
+          <li>Working on real-world enterprise use cases involving AI, automation, and digital transformation.</li>
+          <li>Gained hands-on experience in enterprise-level IT services and Global Capability Center (GCC) operations.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">App Developer Intern | Corbin Technology Solutions</span>
+          <span class="right ital">May 2024 – June 2024</span>
+        </div>
+        <ul>
+          <li>Developed cross-platform mobile applications using Flutter and Dart, including weather and currency converter apps.</li>
+          <li>Integrated REST APIs and Firebase services for real-time data handling and backend functionality.</li>
+          <li>Designed responsive UI components, improving usability across multiple devices.</li>
+          <li>Built and tested multiple mini-projects, strengthening frontend and API integration skills.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Projects</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Vidiwise - AI-Powered Video Analysis Platform</span>
+          <span class="right ital">[Full-Stack • AI/ML • Computer Vision]</span>
+        </div>
+        <ul>
+          <li>Developed full-stack AI-powered video analysis platform enabling intelligent content querying, semantic video search, and automated transcript extraction for educational content using multimodal deep learning techniques</li>
+          <li>Built using React, FastAPI, OpenAI Whisper, OpenCV, and Groq API (Llama-3.3-70B), achieving 70% faster processing than Azure AI Video Indexer and deployed on Vercel/Render with real-time frame analysis capabilities</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="left bold">Smart Surveillance System Using Jetson Nano</span>
+          <span class="right"></span>
+        </div>
+        <ul>
+          <li>As a part of my final year project, developing a real-time surveillance system using YOLOv8 and Jetson Nano for edge-based object detection.</li>
+          <li>Optimizing latency by comparing edge vs cloud inference performance.</li>
+          <li>Implementing TensorRT acceleration for faster model execution.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li><span class="bold">Languages:</span> Python, Java, C/C++ (Basics), SQL, Dart</li>
+        <li><span class="bold">Frameworks:</span> Flutter, Flask</li>
+        <li><span class="bold">Cloud &amp; Databases:</span> AWS, Firebase, MongoDB</li>
+        <li><span class="bold">Tools &amp; APIs:</span> Supabase, Git, Docker, Jupyter Notebooks</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li><a class="link" href="https://www.coursera.org/account/accomplishments/specialization/7H3TABES99AW" target="_blank" rel="noopener">AWS Cloud Fundamentals</a></li>
+      </ul>
+    </section>
+
+  </div>
+
+</body>
+</html>
